@@ -1,1 +1,1 @@
-Welcome to the firststeps wiki!
+Testing the editor
